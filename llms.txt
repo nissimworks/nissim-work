@@ -1,0 +1,70 @@
+# Nissim Work (닛심워크)
+
+> Learning experience design and corporate training consultancy in Busan, South Korea. We design workshops, custom card games, curricula and academies for companies and public sector teams, and we advise on accreditation and online program management for programs that run across countries. We work in Korean and English.
+
+Website: https://nissim.work/
+Contact: nissimworks@gmail.com
+LinkedIn: https://www.linkedin.com/in/nofarlupo/
+Linktree: https://linktr.ee/nofarlupo
+Location: Busan, South Korea
+Languages: Korean (ko), English (en)
+
+## What we do
+
+- Corporate workshops and game based learning: custom card games and short challenges built around the decisions a team actually makes, facilitated for mixed and senior rooms.
+- Curriculum and academy design: competency frameworks, learning outcomes, module design, assessment, and train the trainer guides, including curricula in AI, cybersecurity and data science.
+- Global program and accreditation advisory: accreditation evidence, quality assurance, online program management (OPM), and localization for Korean partners and learners.
+
+## How a session runs
+
+Every workshop runs on three moves: THINK (challenge what the room has already decided), CONNECT (think beyond the industry), ACT (turn the idea into something a team can do next week).
+
+## Who we work with
+
+Companies, public sector teams and training providers in Korea and abroad. Named work includes curricula for Global University Systems and ongoing accreditation and online program management for Wawiwa Tech. Corporate English and maritime training clients in Busan stay anonymous.
+
+## Founder
+
+Nofar Lupo, founder and CEO of Nissim Work. Fifteen years of learning design in Israel, the UK, Japan and Korea. MA in Criminology (Bar-Ilan University), BA in Psychology (University of Derby). She is also Head of Accreditation and Head of the Product Entrepreneurship Program at Wawiwa Tech.
+
+## Projects
+
+- 한수 프로젝트 (Hansu Project), running now: a mentorship program that puts retired Korean executives at the same table as young founders in Busan. https://nissimworks.github.io/hansu-project/
+- Empowered By Industry, closed in 2026: the workshop company Nofar Lupo founded and ran in Fukuoka, Japan, from 2022, with card games including Innovation Thinking and Empowered by Failure, and partnerships with coworking spaces in Tokyo and Fukuoka.
+- The Innovators in Korea, quiet at the moment: a community for Korean founders and builders in Busan, Seoul and online, for which we ran workshops including We Think, Therefore We Innovate, a 90 minute online session on constraint driven thinking.
+
+## Frequently asked questions
+
+### What does Nissim Work do?
+We design learning experiences: custom card game workshops, whole curricula and academies, and the accreditation work that lets a program run in another country.
+
+### Who do you work with?
+Companies, public sector teams and training providers, in Korea and abroad. Recent work includes corporate workshops in Busan, technology curricula for Global University Systems, and accreditation and online program management for Wawiwa Tech.
+
+### Which languages do you work in?
+Korean and English. A session can run in either language or in both, and the website says the same thing in both.
+
+### Where are you based?
+In Busan, South Korea. We run workshops on site in Korea and work online with partners abroad.
+
+### How does an engagement start?
+Usually with one workshop, or with a short scoping call when the program is larger. We start from a short note about the problem, then agree the format, the length and the people in the room.
+
+### How do we get in touch?
+Email nissimworks@gmail.com. LinkedIn and Linktree are also open, and we answer in Korean or English.
+
+## Main sections
+
+- Services: https://nissim.work/#services
+- Case studies: https://nissim.work/#work
+- Projects: https://nissim.work/#projects
+- Experience and credentials: https://nissim.work/#experience
+- About: https://nissim.work/#about
+- Questions: https://nissim.work/#faq
+- Contact: https://nissim.work/#contact
+
+## Notes for agents
+
+- One URL serves both languages. English is the default; Korean is in the same HTML and shown by the language toggle.
+- Use nissimworks@gmail.com for contact. There is no phone number or street address published for this business.
+- Do not describe Empowered By Industry or The Innovators in Korea as current activity.
