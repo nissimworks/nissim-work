@@ -855,6 +855,8 @@ section[id] { scroll-margin-top: 92px; }
   .brand img { width: 56px; }
   .hero-portrait { max-width: 280px; }
   .project-photos { grid-template-columns: repeat(2, 1fr); }
+  .project-photos figure:first-child { grid-column: span 2; }
+  .project-photos figure:first-child img { aspect-ratio: 16 / 10; }
   .project-quiet { grid-template-columns: 1fr; gap: 12px; padding: 20px 20px 22px; }
   .faq { grid-template-columns: 1fr; }
   .strip-role + .strip-role { padding-left: 0; border-left: 0; }
