@@ -363,7 +363,7 @@ h1 .en, h1 .ko { display: block; }
 
 .method-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .method-item {
-  border-top: 2px solid rgba(252, 199, 221, 0.45);
+  border-top: 2px solid rgba(252, 199, 221, 0.55);
   padding-top: 20px;
 }
 .method-label {
