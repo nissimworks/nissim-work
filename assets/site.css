@@ -391,7 +391,7 @@ h1 .en, h1 .ko { display: block; }
 }
 .project-flagship { background: #F2FBF8; border-color: #CFEBE2; }
 .project-top { display: flex; align-items: center; gap: 14px; margin-bottom: 4px; }
-.project-top img { border-radius: 14px; }
+.project-top img { border-radius: 12px; }
 .project h3 { font-size: 22px; letter-spacing: -0.02em; }
 .project h3 .hansu-en {
   font-size: 14px;
@@ -416,6 +416,35 @@ h1 .en, h1 .ko { display: block; }
   font-family: "Poppins", sans-serif;
   font-weight: 600;
   font-size: 17px;
+}
+
+/* Korean typography */
+
+html[data-lang="ko"] h1,
+html[data-lang="ko"] h2,
+html[data-lang="ko"] h3 {
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+
+html[data-lang="ko"] h1 .ko,
+html[data-lang="ko"] h2 .ko {
+  word-break: keep-all;
+  line-height: 1.22;
+}
+
+html[data-lang="ko"] p,
+html[data-lang="ko"] li {
+  word-break: keep-all;
+  line-height: 1.78;
+}
+
+html[data-lang="ko"] .eyebrow,
+html[data-lang="ko"] .case-label,
+html[data-lang="ko"] .credentials-title,
+html[data-lang="ko"] .case-meta {
+  letter-spacing: 0.03em;
+  text-transform: none;
 }
 
 /* About */
