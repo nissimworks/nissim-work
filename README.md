@@ -2,15 +2,18 @@
 
 Static, bilingual (English and Korean) website for Nissim Work (닛심워크), hosted free on GitHub Pages.
 
-Live preview: https://nissimworks.github.io/nissim-work/
+Live site: https://nissim.work/
 
 ## Files
 
-- `index.html`: one page, all sections, with English and Korean text kept side by side
+- `index.html`: one page, all sections, with English and Korean text kept side by side, and JSON-LD for the business, the founder, the three services and the FAQ
 - `assets/site.css`: styles
 - `assets/site.js`: language switch, remembering the last choice in the browser
-- `assets/`: images, logo files, favicons and the two Korean font files
-- `CNAME` is intentionally absent for now. GitHub writes it when the custom domain is saved in Settings, Pages.
+- `assets/`: images (including the founder and Empowered By Industry event photos), logo files, favicons and the two Korean font files
+- `robots.txt`: allows search engines and AI crawlers, points to the sitemap
+- `sitemap.xml`: the single canonical URL, with hreflang alternates for both languages
+- `llms.txt`: a plain text summary for AI agents
+- `CNAME`: written by GitHub when the custom domain was saved in Settings, Pages. Do not delete it.
 
 ## Language switch
 
