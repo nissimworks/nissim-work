@@ -23,7 +23,7 @@ Five working games, each built for a real room:
 - Executive Scenarios: six senior leadership scenarios, from a pre-mortem on a bold idea to a two-chair negotiation, each with a curveball drawn live.
 - Tiik Game Panel: a bilingual innovation workshop board with one situation, five card decks, a timer and team scoring.
 - Wake Up, Hero!: an English listening and speaking battle where saying the reply out loud earns double damage.
-- Topic Manifest: fourteen conversation topics built from a fleet management team's own work, enough for a year of business English sessions.
+- Topic Manifest: fourteen conversation topics built from a fleet management team's own work, each with a warm up, a mission and a wrap, enough for a year of business English sessions.
 
 ## What we do
 
