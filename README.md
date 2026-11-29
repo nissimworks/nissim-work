@@ -9,7 +9,7 @@ Live site: https://nissim.work/
 - `index.html`: one page, all sections, with English and Korean text kept side by side, and JSON-LD for the business, the founder, the three services and the FAQ
 - `assets/site.css`: styles
 - `assets/site.js`: language switch, remembering the last choice in the browser
-- `assets/`: images (including the founder and Empowered By Industry event photos), logo files, favicons and the two Korean font files
+- `assets/`: images (including the founder and Empowered By Industry event photos, and the five game screenshots `game-*.jpg`), logo files, favicons and the two Korean font files
 - `robots.txt`: allows search engines and AI crawlers, points to the sitemap
 - `sitemap.xml`: the single canonical URL, with hreflang alternates for both languages
 - `llms.txt`: a plain text summary for AI agents

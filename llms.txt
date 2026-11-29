@@ -1,6 +1,6 @@
 # Nissim Work (닛심워크)
 
-> Learning experience design and corporate training consultancy in Busan, South Korea. We design workshops, custom card games, curricula and academies for companies and public sector teams, and we advise on accreditation and online program management for programs that run across countries. We work in Korean and English.
+> Learning experience design and corporate training consultancy in Busan, South Korea. We design custom learning games, hands on workshops, internal academies and curricula, and we advise on accreditation and online program management for programs that run across countries. We work in Korean and English.
 
 Website: https://nissim.work/
 Contact: nissimworks@gmail.com
@@ -9,11 +9,27 @@ Linktree: https://linktr.ee/nofarlupo
 Location: Busan, South Korea
 Languages: Korean (ko), English (en)
 
+## What we stand for
+
+- Practise, never present: no passive slide decks. Sessions are cards, timers, plot twists and decisions said out loud.
+- Knowledge that stays: a company's own cases, language and judgement built into an internal academy that the team can run without us.
+- Permission to start: people practise speaking up, testing an idea and acting on it.
+
+## Games we built
+
+Five working games, each built for a real room:
+
+- Captain's Console: a twenty minute spoken English session that runs itself, with four routes, three difficulty gears, a mission, a timer and a plot twist.
+- Executive Scenarios: six senior leadership scenarios, from a pre-mortem on a bold idea to a two-chair negotiation, each with a curveball drawn live.
+- Tiik Game Panel: a bilingual innovation workshop board with one situation, five card decks, a timer and team scoring.
+- Wake Up, Hero!: an English listening and speaking battle where saying the reply out loud earns double damage.
+- Topic Manifest: fourteen conversation topics built from a fleet management team's own work, enough for a year of business English sessions.
+
 ## What we do
 
-- Corporate workshops and game based learning: custom card games and short challenges built around the decisions a team actually makes, facilitated for mixed and senior rooms.
-- Curriculum and academy design: competency frameworks, learning outcomes, module design, assessment, and train the trainer guides, including curricula in AI, cybersecurity and data science.
-- Global program and accreditation advisory: accreditation evidence, quality assurance, online program management (OPM), and localization for Korean partners and learners.
+- Custom games and workshops: card, board and digital games built from the decisions a team actually makes, plus short challenges and constraint based creativity sessions, facilitated for mixed and senior rooms.
+- Internal academies and curriculum: competency frameworks, learning outcomes, module design, assessment, facilitator guides and the games that carry them, including curricula in AI, cybersecurity and data science.
+- Accreditation and OPM advisory: accreditation evidence, quality assurance, online program management (OPM), and localization for Korean partners and learners.
 
 ## How a session runs
 
@@ -25,7 +41,7 @@ Companies, public sector teams and training providers in Korea and abroad. Named
 
 ## Founder
 
-Nofar Lupo, founder and CEO of Nissim Work. Fifteen years of learning design in Israel, the UK, Japan and Korea. MA in Criminology (Bar-Ilan University), BA in Psychology (University of Derby). She is also Head of Accreditation and Head of the Product Entrepreneurship Program at Wawiwa Tech.
+Nofar Lupo, founder and CEO of Nissim Work. Fifteen years of learning design in Israel, the UK, Japan and Korea. MA in Criminology (Bar-Ilan University), BA in Psychology (University of Derby). She designs and prototypes the games herself. She is also Head of Accreditation and Head of the Product Entrepreneurship Program at Wawiwa Tech.
 
 ## Projects
 
@@ -36,7 +52,10 @@ Nofar Lupo, founder and CEO of Nissim Work. Fifteen years of learning design in 
 ## Frequently asked questions
 
 ### What does Nissim Work do?
-We design learning experiences: custom card game workshops, whole curricula and academies, and the accreditation work that lets a program run in another country.
+We build learning that people do rather than watch: custom games, hands on workshops, and internal academies that turn a company's own knowledge into something teams can play, keep and pass on. We also handle the accreditation work that lets a program run in another country.
+
+### Can you build a game from our own material?
+Yes, that is the usual starting point. Send one real decision your team makes, or one case your senior people keep explaining, and we come back with a playable prototype in two to four weeks. From there we test it in a real room and rebuild what does not work.
 
 ### Who do you work with?
 Companies, public sector teams and training providers, in Korea and abroad. Recent work includes corporate workshops in Busan, technology curricula for Global University Systems, and accreditation and online program management for Wawiwa Tech.
@@ -44,17 +63,15 @@ Companies, public sector teams and training providers, in Korea and abroad. Rece
 ### Which languages do you work in?
 Korean and English. A session can run in either language or in both, and the website says the same thing in both.
 
-### Where are you based?
-In Busan, South Korea. We run workshops on site in Korea and work online with partners abroad.
-
 ### How does an engagement start?
-Usually with one workshop, or with a short scoping call when the program is larger. We start from a short note about the problem, then agree the format, the length and the people in the room.
+Usually with one game, one workshop, or a short scoping call when the program is larger. We start from a short note about the problem, then agree the format, the length and the people in the room.
 
 ### How do we get in touch?
 Email nissimworks@gmail.com. LinkedIn and Linktree are also open, and we answer in Korean or English.
 
 ## Main sections
 
+- Games: https://nissim.work/#games
 - Services: https://nissim.work/#services
 - Case studies: https://nissim.work/#work
 - Projects: https://nissim.work/#projects
@@ -68,3 +85,4 @@ Email nissimworks@gmail.com. LinkedIn and Linktree are also open, and we answer 
 - One URL serves both languages. English is the default; Korean is in the same HTML and shown by the language toggle.
 - Use nissimworks@gmail.com for contact. There is no phone number or street address published for this business.
 - Do not describe Empowered By Industry or The Innovators in Korea as current activity.
+- The game screenshots on the site are anonymised: no client names appear in them.
